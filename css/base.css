@@ -1,0 +1,58 @@
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--ivory);
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:19px;
+  line-height:1.5;
+}
+h1,h2,h3,.display{
+  font-family:var(--font-display);
+  text-transform:uppercase;
+  letter-spacing:.01em;
+  line-height:.98;
+  margin:0;
+  font-weight:400;
+}
+.mono{font-family:var(--font-mono); letter-spacing:.03em;}
+a{color:inherit;}
+img,svg{display:block;}
+button{font:inherit;}
+.wrap{max-width:1180px; margin:0 auto; padding:0 32px;}
+.eyebrow{
+  font-family:var(--font-mono);
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  font-size:12.5px;
+  font-weight:500;
+}
+.rule-label{
+  display:flex; align-items:center; gap:14px;
+  font-family:var(--font-body);
+  font-style:italic; font-size:19px;
+}
+.rule-label::before,.rule-label::after{content:""; height:1px; width:34px; background:currentColor; opacity:.45;}
+:focus-visible{outline:2px solid var(--red); outline-offset:3px;}
+
+/* ---------- SECTION SHELL (shared by every section) ---------- */
+section{padding:96px 0;}
+.section-head{max-width:640px; margin-bottom:56px;}
+.section-head .eyebrow{color:var(--red); margin-bottom:14px;}
+.section-head h2{font-size:clamp(30px,3.6vw,44px); color:var(--green-900);}
+.section-head p{color:var(--ink-soft); font-size:19px; margin-top:14px;}
+
+/* ---------- BUTTONS (shared) ---------- */
+.btn{
+  display:inline-flex; align-items:center; gap:10px;
+  padding:15px 26px; text-decoration:none; font-family:var(--font-mono);
+  font-size:13px; letter-spacing:.08em; text-transform:uppercase;
+  border-radius:2px; border:none; cursor:pointer;
+  transition:transform .2s ease, background .2s ease, color .2s ease;
+}
+.btn-primary{background:var(--green-900); color:var(--ivory);}
+.btn-primary:hover{background:var(--red); transform:translateY(-2px);}
+.btn-primary:disabled{opacity:.6; cursor:progress; transform:none;}
+.btn-ghost{border:1px solid var(--ink); color:var(--ink); background:transparent;}
+.btn-ghost:hover{background:var(--ink); color:var(--ivory); transform:translateY(-2px);}

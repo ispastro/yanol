@@ -1,0 +1,52 @@
+/* ---------- SERVICES ---------- */
+.services-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:2px; background:var(--line);}
+.service-card{background:var(--ivory-2); padding:38px 32px;}
+.service-card .num{font-family:var(--font-mono); font-size:12px; color:var(--red); margin-bottom:16px; display:block;}
+.service-card h3{font-size:25px; color:var(--green-950); margin-bottom:18px; text-transform:none; letter-spacing:0;}
+.service-card ul{list-style:none; margin:0; padding:0;}
+.service-card li{
+  padding:9px 0; border-top:1px solid var(--line); font-size:17px; color:var(--ink-soft);
+  display:flex; gap:10px; align-items:baseline;
+}
+.service-card li:first-child{border-top:none;}
+.service-card li::before{content:"—"; color:var(--brass); font-family:var(--font-mono); font-size:13px;}
+
+/* ---------- EVENT CHIPS ---------- */
+.chips-wrap{background:var(--ivory-2); border:1px solid var(--line); padding:40px; border-radius:3px;}
+.chips{display:flex; flex-wrap:wrap; gap:12px;}
+.chip{
+  font-family:var(--font-mono); font-size:12.5px; text-transform:uppercase; letter-spacing:.06em;
+  border:1px solid var(--green-900); color:var(--green-900); padding:9px 18px; border-radius:100px;
+}
+
+/* ---------- WHY CHOOSE ---------- */
+.why-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:20px 40px;}
+.why-item{display:flex; gap:16px; align-items:flex-start; padding:18px 0; border-bottom:1px solid var(--line);}
+.why-check{
+  flex:none; width:26px; height:26px; border-radius:50%; background:var(--green-900); color:var(--ivory);
+  display:flex; align-items:center; justify-content:center; font-size:13px; margin-top:2px;
+}
+.why-item p{margin:0; font-size:19px; color:var(--ink);}
+
+/* ---------- VISION / MISSION ---------- */
+.vm{background:var(--green-950); color:var(--ivory);}
+.vm .wrap{display:grid; grid-template-columns:1fr 1px 1fr; gap:0; align-items:start;}
+.vm-col{padding:10px 48px;}
+.vm-col:first-child{padding-left:0;}
+.vm-col:last-child{padding-right:0;}
+.vm-divider{background:var(--line-dark); height:100%; min-height:180px;}
+.vm .eyebrow{color:var(--brass); margin-bottom:14px;}
+.vm h3{font-size:28px; color:var(--ivory); margin-bottom:16px; text-transform:none; letter-spacing:0;}
+.vm p{color:rgba(237,239,227,.78); font-size:19px; margin:0;}
+
+/* ---------- VALUES ---------- */
+.values-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:16px;}
+.value-tag{
+  border:1px solid var(--line); padding:26px 18px; text-align:left; background:var(--ivory-2);
+  border-top:3px solid var(--brass);
+}
+.value-tag h4{
+  font-family:var(--font-mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em;
+  color:var(--red); margin:0 0 12px;
+}
+.value-tag p{margin:0; font-size:16.5px; color:var(--ink-soft); line-height:1.45;}

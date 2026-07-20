@@ -1,0 +1,23 @@
+/* ==========================================================================
+   Design tokens — single source of truth for color, spacing rhythm, shadow.
+   Change brand colors here only; nothing else in /css should hardcode a hex.
+   ========================================================================== */
+:root{
+  --green-950:#071F16;
+  --green-900:#0E3B29;
+  --green-800:#144A34;
+  --green-700:#1C5B41;
+  --ivory:#F4F3EA;
+  --ivory-2:#FBFAF5;
+  --ink:#12201A;
+  --ink-soft:#4A594F;
+  --red:#D42A2E;
+  --brass:#C7A24B;
+  --line:rgba(18,32,26,.14);
+  --line-dark:rgba(244,243,234,.18);
+  --shadow:0 20px 50px -20px rgba(4,20,14,.5);
+
+  --font-display:'Anton', sans-serif;
+  --font-body:'Cormorant Garamond', serif;
+  --font-mono:'IBM Plex Mono', monospace;
+}
