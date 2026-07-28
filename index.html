@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="css/hero.css">
 <link rel="stylesheet" href="css/sections.css">
 <link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/forms.css">
 <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
@@ -31,6 +32,7 @@
       <a href="#events">Events</a>
       <a href="#values">Values</a>
       <a href="#contact">Contact</a>
+      <a href="apply.html">Join Our Team</a>
       <a class="call-pill" href="tel:+251912603449">Call Now →</a>
     </nav>
     <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -45,7 +47,7 @@
       <h1>Professional hands behind every event that runs <em>on time.</em></h1>
       <p class="lead">Yalon supplies trained waiters, chefs, bartenders, stewards and supervisors for corporate, government, diplomatic and private events — plus the setup teams that get the room ready before your guests arrive.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#contact">Request Staff →</a>
+        <a class="btn btn-primary" href="request.html">Request Staff →</a>
         <a class="btn btn-ghost" href="#services">View Services</a>
       </div>
     </div>
@@ -196,92 +198,85 @@
   </div>
 </section>
 
-<section id="contact">
+<section id="contact" class="contact-section">
   <div class="wrap">
-    <div class="cta">
-      <div>
-        <div class="eyebrow" style="color:var(--brass); margin-bottom:14px;">Get in touch</div>
-        <h2>Every event represents your reputation. Let's staff it right.</h2>
-        <p>Tell us your event date, headcount and role mix — we'll confirm a roster within one business day.</p>
 
-        <ul class="contact-list">
-<li>
-  <span class="c-ico">📞</span>
-  <span class="lbl">Phone</span>
-  <span class="val">
-    <a href="tel:+251912603449">+251 912 603 449</a>
-    &nbsp;|&nbsp;
-    <a href="tel:+251953293198">+251 953 293 198</a>
-  </span>
-</li>
-          <li>
-            <span class="c-ico">✉️</span>
-            <a href="mailto:yaloncateringservice@gmail.com"><span class="lbl">Email</span><span class="val">yaloncateringservice@gmail.com</span></a>
-          </li>
-          <li>
-            <span class="c-ico">📍</span>
-            <span><span class="lbl">Location</span><span class="val">Addis Ababa, Ethiopia</span></span>
-          </li>
-        </ul>
+    <!-- Section header -->
+    <div class="contact-header">
+      <div class="eyebrow">Work with us</div>
+      <h2>Two ways to get started</h2>
+    </div>
+
+    <!-- Asymmetric action layout -->
+    <div class="action-layout">
+
+      <!-- Left: editorial statement -->
+      <div class="action-statement">
+        <p class="action-statement-text">Every event represents your reputation.<br>Every application is a career step.</p>
+        <div class="action-rule"></div>
+        <div class="action-contact-inline">
+          <a href="tel:+251912603449" class="action-phone">+251 912 603 449</a>
+          <span class="action-divider">·</span>
+          <a href="mailto:yaloncateringservice@gmail.com" class="action-email">yaloncateringservice@gmail.com</a>
+        </div>
       </div>
 
-      <form class="inquiry-form" id="inquiryForm" novalidate>
-        <div class="form-row">
-          <div class="form-field">
-            <label for="name">Your name</label>
-            <input id="name" name="name" type="text" required autocomplete="name">
+      <!-- Right: two ruled action rows -->
+      <div class="action-rows">
+
+        <div class="action-row">
+          <div class="action-row-meta">
+            <span class="action-row-num">01</span>
+            <span class="action-row-tag">For event organisers</span>
           </div>
-          <div class="form-field">
-            <label for="organization">Organization</label>
-            <input id="organization" name="organization" type="text" autocomplete="organization">
+          <div class="action-row-content">
+            <h3 class="action-row-title">Request Staff</h3>
+            <p class="action-row-desc">Trained waiters, chefs, bartenders, stewards and supervisors — confirmed within one business day.</p>
           </div>
+          <a class="action-row-btn" href="request.html">
+            Start a Request
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
         </div>
-        <div class="form-row">
-          <div class="form-field">
-            <label for="phone">Phone</label>
-            <input id="phone" name="phone" type="tel" required autocomplete="tel">
+
+        <div class="action-row action-row--accent">
+          <div class="action-row-meta">
+            <span class="action-row-num">02</span>
+            <span class="action-row-tag">For hospitality professionals</span>
           </div>
-          <div class="form-field">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" autocomplete="email">
+          <div class="action-row-content">
+            <h3 class="action-row-title">Join Our Roster</h3>
+            <p class="action-row-desc">Flexible casual shifts at corporate, diplomatic and private events across Addis Ababa.</p>
           </div>
+          <a class="action-row-btn action-row-btn--brass" href="apply.html">
+            Apply Now
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
         </div>
-        <div class="form-row">
-          <div class="form-field">
-            <label for="event_date">Event date</label>
-            <input id="event_date" name="event_date" type="date">
-          </div>
-          <div class="form-field">
-            <label for="event_type">Event type</label>
-            <select id="event_type" name="event_type">
-              <option value="corporate">Corporate</option>
-              <option value="conference">Conference / Meeting</option>
-              <option value="government">Government</option>
-              <option value="diplomatic">Diplomatic</option>
-              <option value="ngo">NGO</option>
-              <option value="wedding">Wedding</option>
-              <option value="private">Private Celebration</option>
-              <option value="vip">VIP Event</option>
-              <option value="outdoor">Outdoor Event</option>
-            </select>
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="form-field full">
-            <label for="headcount">Roles needed &amp; headcount</label>
-            <input id="headcount" name="headcount" type="text" placeholder="e.g. 8 waiters, 2 bartenders">
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="form-field full">
-            <label for="message">Additional details</label>
-            <textarea id="message" name="message" rows="3"></textarea>
-          </div>
-        </div>
-        <button class="btn btn-primary" type="submit">Send Request</button>
-        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-      </form>
+
+      </div>
     </div>
+
+    <!-- Contact footer strip -->
+    <div class="cfr">
+      <a class="cfr-item" href="tel:+251912603449">
+        <span class="cfr-lbl">Phone</span>
+        <span class="cfr-val">+251 912 603 449</span>
+      </a>
+      <a class="cfr-item" href="tel:+251953293198">
+        <span class="cfr-lbl">Phone</span>
+        <span class="cfr-val">+251 953 293 198</span>
+      </a>
+      <a class="cfr-item" href="mailto:yaloncateringservice@gmail.com">
+        <span class="cfr-lbl">Email</span>
+        <span class="cfr-val">yaloncateringservice@gmail.com</span>
+      </a>
+      <div class="cfr-item cfr-item--static">
+        <span class="cfr-lbl">Location</span>
+        <span class="cfr-val">Addis Ababa, Ethiopia</span>
+      </div>
+    </div>
+
   </div>
 </section>
 

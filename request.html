@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request Staff — YALON Professional Staffing</title>
+<meta name="description" content="Submit a staffing request for your event. Yalon will confirm your roster within one business day.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60'%3E%3Cpath d='M5 20 L20 30 L30 12 L40 26 L50 8 L60 26 L70 12 L80 30 L95 20 L85 45 L15 45 Z' fill='%23C8232B'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/forms.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <img src="assets/yalon_logo.png" alt="Yalon">
+    </a>
+    <nav class="navlinks">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#events">Events</a>
+      <a href="index.html#values">Values</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="apply.html">Join Our Team</a>
+      <a class="call-pill" href="tel:+251912603449">Call Now →</a>
+    </nav>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      Request Staff
+    </div>
+    <h1>Staff Request Form</h1>
+    <p>Fill in your event details and we'll confirm your roster within one business day.</p>
+  </div>
+</div>
+
+<!-- Form Body -->
+<div class="form-page">
+  <div class="wrap">
+
+    <!-- Success screen (hidden until submit) -->
+    <div class="form-success" id="requestSuccess">
+      <div class="success-icon">✓</div>
+      <h2>Request Received</h2>
+      <p>We'll review your event details and confirm a roster within one business day. Expect a call or email from our team shortly.</p>
+      <a href="index.html" class="btn btn-primary">Back to Home</a>
+    </div>
+
+    <div class="form-shell" id="requestShell">
+
+      <!-- Sidebar step nav -->
+      <aside class="step-sidebar" aria-label="Form sections">
+        <ol class="step-nav" id="stepNav">
+          <li class="active" data-step="0">
+            <span class="step-num">1</span>
+            <span class="step-label">Your Info</span>
+          </li>
+          <li data-step="1">
+            <span class="step-num">2</span>
+            <span class="step-label">Service Type</span>
+          </li>
+          <li data-step="2">
+            <span class="step-num">3</span>
+            <span class="step-label">Event Details</span>
+          </li>
+          <li data-step="3">
+            <span class="step-num">4</span>
+            <span class="step-label">Staff Needed</span>
+          </li>
+          <li data-step="4">
+            <span class="step-num">5</span>
+            <span class="step-label">Additional Info</span>
+          </li>
+          <li data-step="5">
+            <span class="step-num">6</span>
+            <span class="step-label">Payment &amp; Terms</span>
+          </li>
+        </ol>
+      </aside>
+
+      <!-- Form card -->
+      <div class="form-card">
+        <form id="requestForm" novalidate>
+
+          <!-- ── Step 1: Customer Information ── -->
+          <div class="form-step is-active" data-step="0">
+            <div class="step-header">
+              <div class="step-tag">Section 1 of 6</div>
+              <h2>Your Information</h2>
+              <p>Tell us who you are and how we can reach you.</p>
+            </div>
+
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="company_name">Company / Organization <span class="req">*</span></label>
+                <input id="company_name" name="company_name" type="text" required autocomplete="organization">
+                <span class="field-error" id="err_company_name">Please enter your company or organization name.</span>
+              </div>
+              <div class="fp-field">
+                <label for="contact_person">Contact Person <span class="req">*</span></label>
+                <input id="contact_person" name="contact_person" type="text" required autocomplete="name">
+                <span class="field-error" id="err_contact_person">Please enter the contact person's name.</span>
+              </div>
+            </div>
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="job_title">Job Title</label>
+                <input id="job_title" name="job_title" type="text" autocomplete="organization-title">
+              </div>
+              <div class="fp-field">
+                <label for="phone_number">Phone Number <span class="req">*</span></label>
+                <input id="phone_number" name="phone_number" type="tel" required autocomplete="tel">
+                <span class="field-error" id="err_phone_number">Please enter a phone number.</span>
+              </div>
+            </div>
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="whatsapp_number">WhatsApp Number</label>
+                <input id="whatsapp_number" name="whatsapp_number" type="tel" autocomplete="tel">
+              </div>
+              <div class="fp-field">
+                <label for="email">Email Address <span class="req">*</span></label>
+                <input id="email" name="email" type="email" required autocomplete="email">
+                <span class="field-error" id="err_email">Please enter a valid email address.</span>
+              </div>
+            </div>
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="company_address">Company Address</label>
+                <input id="company_address" name="company_address" type="text" autocomplete="street-address">
+              </div>
+              <div class="fp-field">
+                <label for="city">City</label>
+                <input id="city" name="city" type="text" value="Addis Ababa" autocomplete="address-level2">
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <span></span>
+              <button type="button" class="btn-next" data-next="1">Next: Service Type →</button>
+            </div>
+          </div>
+
+          <!-- ── Step 2: Service Required ── -->
+          <div class="form-step" data-step="1">
+            <div class="step-header">
+              <div class="step-tag">Section 2 of 6</div>
+              <h2>Service Required</h2>
+              <p>Select the service categories and roles you need for your event.</p>
+            </div>
+
+            <div class="fp-row single">
+              <div class="fp-field">
+                <label>Service Type <span class="req">*</span></label>
+                <div class="check-group inline" id="service_types_group">
+                  <label class="check-label">
+                    <input type="checkbox" name="service_types" value="hospitality_staffing">
+                    Hospitality Staffing
+                  </label>
+                  <label class="check-label">
+                    <input type="checkbox" name="service_types" value="event_staffing">
+                    Event Staffing
+                  </label>
+                </div>
+                <span class="field-error" id="err_service_types">Please select at least one service type.</span>
+              </div>
+            </div>
+
+            <div class="fp-row single" style="margin-top:24px;">
+              <div class="fp-field">
+                <label>Positions Required <span class="req">*</span></label>
+                <div class="check-group inline" id="positions_requested_group">
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="waiter_waitress"> Waiters &amp; Waitresses</label>
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="chef"> Chefs</label>
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="cook"> Cooks</label>
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="kitchen_assistant"> Kitchen Assistants</label>
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="bartender"> Bartenders</label>
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="steward"> Stewards</label>
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="cashier"> Cashiers</label>
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="barista"> Baristas</label>
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="cleaner"> Cleaners</label>
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="event_support_staff"> Event Support Staff</label>
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="supervisor"> Supervisors</label>
+                  <label class="check-label"><input type="checkbox" name="positions_requested" value="other"> Other</label>
+                </div>
+                <span class="field-error" id="err_positions_requested">Please select at least one position.</span>
+              </div>
+            </div>
+
+            <div class="fp-row single" style="margin-top:16px;">
+              <div class="fp-field" id="other_position_wrap" style="display:none;">
+                <label for="other_position_note">Specify Other Position</label>
+                <input id="other_position_note" name="other_position_note" type="text">
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <button type="button" class="btn-back" data-prev="0">← Back</button>
+              <button type="button" class="btn-next" data-next="2">Next: Event Details →</button>
+            </div>
+          </div>
+
+          <!-- ── Step 3: Event / Service Details ── -->
+          <div class="form-step" data-step="2">
+            <div class="step-header">
+              <div class="step-tag">Section 3 of 6</div>
+              <h2>Event Details</h2>
+              <p>Help us understand the scale and timing of your event.</p>
+            </div>
+
+            <div class="fp-row single">
+              <div class="fp-field">
+                <label for="event_name">Event Name</label>
+                <input id="event_name" name="event_name" type="text" placeholder="e.g. Annual Gala Dinner 2026">
+              </div>
+            </div>
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="event_date">Event Date</label>
+                <input id="event_date" name="event_date" type="date">
+              </div>
+              <div class="fp-field">
+                <label for="event_venue">Venue / Location</label>
+                <input id="event_venue" name="event_venue" type="text" placeholder="e.g. Sheraton Addis">
+              </div>
+            </div>
+            <div class="fp-row triple">
+              <div class="fp-field">
+                <label for="start_time">Start Time</label>
+                <input id="start_time" name="start_time" type="time">
+              </div>
+              <div class="fp-field">
+                <label for="end_time">End Time</label>
+                <input id="end_time" name="end_time" type="time">
+              </div>
+              <div class="fp-field">
+                <label for="number_of_guests">Number of Guests</label>
+                <input id="number_of_guests" name="number_of_guests" type="number" min="0" placeholder="0">
+              </div>
+            </div>
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="total_staff_required">Total Staff Required</label>
+                <input id="total_staff_required" name="total_staff_required" type="number" min="0" placeholder="0">
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <button type="button" class="btn-back" data-prev="1">← Back</button>
+              <button type="button" class="btn-next" data-next="3">Next: Staff Breakdown →</button>
+            </div>
+          </div>
+
+          <!-- ── Step 4: Staff Breakdown ── -->
+          <div class="form-step" data-step="3">
+            <div class="step-header">
+              <div class="step-tag">Section 4 of 6</div>
+              <h2>Staff Breakdown</h2>
+              <p>Enter the number of staff needed per role. Only the roles you selected earlier are shown.</p>
+            </div>
+
+            <div class="fp-row single">
+              <table class="breakdown-table" id="breakdownTable">
+                <thead>
+                  <tr>
+                    <th>Role</th>
+                    <th style="width:100px; text-align:center;">Count</th>
+                  </tr>
+                </thead>
+                <tbody id="breakdownBody">
+                  <!-- Rows injected by request-form.js based on checked positions -->
+                </tbody>
+              </table>
+            </div>
+
+            <div class="step-footer">
+              <button type="button" class="btn-back" data-prev="2">← Back</button>
+              <button type="button" class="btn-next" data-next="4">Next: Additional Info →</button>
+            </div>
+          </div>
+
+          <!-- ── Step 5: Additional Information ── -->
+          <div class="form-step" data-step="4">
+            <div class="step-header">
+              <div class="step-tag">Section 5 of 6</div>
+              <h2>Additional Information</h2>
+              <p>Any special requirements, dress codes, or notes for our team.</p>
+            </div>
+
+            <div class="fp-row single">
+              <div class="fp-field">
+                <label for="requirements_description">Requirements Description</label>
+                <textarea id="requirements_description" name="requirements_description" rows="3" placeholder="e.g. All staff must wear black and white uniforms…"></textarea>
+              </div>
+            </div>
+            <div class="fp-row single">
+              <div class="fp-field">
+                <label for="special_instructions">Special Instructions</label>
+                <textarea id="special_instructions" name="special_instructions" rows="3" placeholder="e.g. Staff should arrive 2 hours before the event…"></textarea>
+              </div>
+            </div>
+            <div class="fp-row single">
+              <div class="fp-field">
+                <label for="additional_comments">Additional Comments</label>
+                <textarea id="additional_comments" name="additional_comments" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <button type="button" class="btn-back" data-prev="3">← Back</button>
+              <button type="button" class="btn-next" data-next="5">Next: Payment &amp; Terms →</button>
+            </div>
+          </div>
+
+          <!-- ── Step 6: Payment & Terms ── -->
+          <div class="form-step" data-step="5">
+            <div class="step-header">
+              <div class="step-tag">Section 6 of 6</div>
+              <h2>Payment &amp; Terms</h2>
+              <p>Select your preferred payment method and confirm you agree to our terms.</p>
+            </div>
+
+            <div class="fp-row single">
+              <div class="fp-field">
+                <label for="preferred_payment_method">Preferred Payment Method</label>
+                <select id="preferred_payment_method" name="preferred_payment_method">
+                  <option value="">— Select —</option>
+                  <option value="bank_transfer">Bank Transfer</option>
+                  <option value="telebirr">TeleBirr</option>
+                  <option value="cbe_birr">CBE Birr</option>
+                  <option value="cash">Cash</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="fp-row single" id="other_payment_wrap" style="display:none;">
+              <div class="fp-field">
+                <label for="other_payment_note">Specify Payment Method</label>
+                <input id="other_payment_note" name="other_payment_note" type="text">
+              </div>
+            </div>
+
+            <div class="fp-row single" style="margin-top:28px;">
+              <div class="fp-field">
+                <label style="margin-bottom:14px;">Terms &amp; Conditions <span class="req">*</span></label>
+                <div class="check-group">
+                  <label class="check-label">
+                    <input type="checkbox" name="confirmed_accurate_info" id="confirmed_accurate_info" required>
+                    I confirm that all information provided is accurate and complete.
+                  </label>
+                  <label class="check-label">
+                    <input type="checkbox" name="understood_non_binding" id="understood_non_binding" required>
+                    I understand this form is a service request and not a binding contract.
+                  </label>
+                  <label class="check-label">
+                    <input type="checkbox" name="agreed_advance_payment" id="agreed_advance_payment" required>
+                    I agree that an advance payment may be required to confirm the booking.
+                  </label>
+                  <label class="check-label">
+                    <input type="checkbox" name="agreed_balance_payment" id="agreed_balance_payment" required>
+                    I agree to settle the remaining balance on or before the event date.
+                  </label>
+                  <label class="check-label">
+                    <input type="checkbox" name="agreed_terms_conditions" id="agreed_terms_conditions" required>
+                    I have read and agreed to Yalon's terms and conditions.
+                  </label>
+                </div>
+                <span class="field-error" id="err_terms">Please agree to all terms before submitting.</span>
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <button type="button" class="btn-back" data-prev="4">← Back</button>
+              <button type="submit" class="btn-next" id="requestSubmitBtn">Submit Request →</button>
+            </div>
+            <p class="form-status-bar" id="requestStatus" role="status" aria-live="polite"></p>
+          </div>
+
+        </form>
+      </div><!-- /.form-card -->
+    </div><!-- /.form-shell -->
+  </div><!-- /.wrap -->
+</div><!-- /.form-page -->
+
+<footer>
+  <div class="wrap foot-row">
+    <a href="index.html" class="brand">
+      <img src="assets/yalon_logo.png" alt="Yalon Logo">
+    </a>
+    <span class="fine">© <span id="year"></span> Yalon Professional Staffing Solutions — Addis Ababa, Ethiopia</span>
+  </div>
+</footer>
+
+<script type="module" src="js/nav.js"></script>
+<script type="module" src="js/request-form.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

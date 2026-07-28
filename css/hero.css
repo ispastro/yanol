@@ -28,35 +28,49 @@ z-index:1;
 .roster::after{
   content:"";
   position:absolute;
-  top:2px; left:50%;
+  top:4px; left:50%;
   transform:translateX(-50%) rotate(-3deg);
-  width:70px; height:8px;
-  background:rgba(0,0,0,.12);
-  filter:blur(4px);
+  width:88px; height:10px;
+  background:rgba(0,0,0,.18);
+  filter:blur(5px);
   z-index:1;
 }
 
-/* the washi tape itself — sits on top of the shadow */
+/* the washi tape itself — torn zigzag edges via clip-path */
 .roster::before{
   content:"";
   position:absolute;
-  top:-12px; left:50%;
+  top:-16px; left:50%;
   transform:translateX(-50%) rotate(-3deg);
-  width:64px; height:24px;
+  width:92px;
+  height:34px;
+  opacity:.87;
+
+  /* diagonal stripe texture — two closely-related brass tones */
   background:
     repeating-linear-gradient(
-      -45deg,
-      rgba(255,255,255,.12) 0px,
-      rgba(255,255,255,.12) 2px,
-      transparent 2px,
-      transparent 6px
-    ),
-    var(--brass);
-  opacity:.88;
-  border-radius:1px;
-  box-shadow:
-    0 3px 5px -2px rgba(0,0,0,.4),
-    inset 0 0 0 1px rgba(255,255,255,.15);
+      45deg,
+      var(--tape-a)  0px,
+      var(--tape-a)  5px,
+      var(--tape-b)  5px,
+      var(--tape-b) 10px
+    );
+
+  /* torn zigzag on left and right edges — 16 teeth per side */
+  clip-path: polygon(
+    0%   0%, 100% 0%,
+    100%  0%,  96%  6%, 100% 12%,  96% 18%, 100% 24%,
+     96% 30%, 100% 36%,  96% 42%, 100% 48%,  96% 54%,
+    100% 60%,  96% 66%, 100% 72%,  96% 78%, 100% 84%,
+     96% 90%, 100% 100%,
+    0% 100%,
+      4% 94%,   0% 88%,   4% 82%,   0% 76%,   4% 70%,
+      0% 64%,   4% 58%,   0% 52%,   4% 46%,   0% 40%,
+      4% 34%,   0% 28%,   4% 22%,   0% 16%,   4% 10%,
+      0%  4%,   0%  0%
+  );
+
+  box-shadow: 0 3px 6px rgba(0,0,0,.18);
   z-index:2;
 }
 

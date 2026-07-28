@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join Our Team — YALON Professional Staffing</title>
+<meta name="description" content="Apply to join Yalon's roster of hospitality professionals. Work at top corporate, government, and private events in Addis Ababa.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60'%3E%3Cpath d='M5 20 L20 30 L30 12 L40 26 L50 8 L60 26 L70 12 L80 30 L95 20 L85 45 L15 45 Z' fill='%23C8232B'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/forms.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <img src="assets/yalon_logo.png" alt="Yalon">
+    </a>
+    <nav class="navlinks">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#events">Events</a>
+      <a href="index.html#values">Values</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="apply.html" aria-current="page">Join Our Team</a>
+      <a class="call-pill" href="tel:+251912603449">Call Now →</a>
+    </nav>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      Join Our Team
+    </div>
+    <h1>Casual Employee Application</h1>
+    <p>Join Yalon's roster of hospitality professionals. We'll review your application within two business days.</p>
+  </div>
+</div>
+
+<!-- Form Body -->
+<div class="form-page">
+  <div class="wrap">
+
+    <!-- Success screen -->
+    <div class="form-success" id="applySuccess">
+      <div class="success-icon">✓</div>
+      <h2>Application Submitted</h2>
+      <p>Thank you for applying. Our team will review your application and get back to you within two business days.</p>
+      <a href="index.html" class="btn btn-primary">Back to Home</a>
+    </div>
+
+    <div class="form-shell" id="applyShell">
+
+      <!-- Sidebar step nav -->
+      <aside class="step-sidebar" aria-label="Form sections">
+        <ol class="step-nav" id="applyStepNav">
+          <li class="active" data-step="0">
+            <span class="step-num">1</span>
+            <span class="step-label">Personal Info</span>
+          </li>
+          <li data-step="1">
+            <span class="step-num">2</span>
+            <span class="step-label">Emergency Contact</span>
+          </li>
+          <li data-step="2">
+            <span class="step-num">3</span>
+            <span class="step-label">Position &amp; Education</span>
+          </li>
+          <li data-step="3">
+            <span class="step-num">4</span>
+            <span class="step-label">Experience</span>
+          </li>
+          <li data-step="4">
+            <span class="step-num">5</span>
+            <span class="step-label">Availability &amp; Skills</span>
+          </li>
+          <li data-step="5">
+            <span class="step-num">6</span>
+            <span class="step-label">Medical &amp; Declaration</span>
+          </li>
+          <li data-step="6">
+            <span class="step-num">7</span>
+            <span class="step-label">Documents</span>
+          </li>
+        </ol>
+      </aside>
+
+      <!-- Form card -->
+      <div class="form-card">
+        <form id="applyForm" novalidate enctype="multipart/form-data">
+
+          <!-- ── Step 1: Personal Information ── -->
+          <div class="form-step is-active" data-step="0">
+            <div class="step-header">
+              <div class="step-tag">Section 1 of 7</div>
+              <h2>Personal Information</h2>
+              <p>Basic contact and identity details.</p>
+            </div>
+
+            <div class="fp-row">
+              <div class="fp-field span-2">
+                <label for="full_name">Full Name <span class="req">*</span></label>
+                <input id="full_name" name="full_name" type="text" required autocomplete="name">
+                <span class="field-error" id="err_full_name">Please enter your full name.</span>
+              </div>
+            </div>
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender">
+                  <option value="">— Select —</option>
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                  <option value="prefer_not_to_say">Prefer not to say</option>
+                </select>
+              </div>
+              <div class="fp-field">
+                <label for="date_of_birth">Date of Birth <span class="req">*</span></label>
+                <input id="date_of_birth" name="date_of_birth" type="date" required autocomplete="bday">
+                <span class="field-error" id="err_date_of_birth">Please enter your date of birth.</span>
+              </div>
+            </div>
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="nationality">Nationality</label>
+                <input id="nationality" name="nationality" type="text" value="Ethiopian" autocomplete="country-name">
+              </div>
+              <div class="fp-field">
+                <label for="phone_number">Phone Number <span class="req">*</span></label>
+                <input id="phone_number" name="phone_number" type="tel" required autocomplete="tel">
+                <span class="field-error" id="err_phone_number">Please enter your phone number.</span>
+              </div>
+            </div>
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="whatsapp_number">WhatsApp Number</label>
+                <input id="whatsapp_number" name="whatsapp_number" type="tel" autocomplete="tel">
+              </div>
+              <div class="fp-field">
+                <label for="email">Email Address <span class="req">*</span></label>
+                <input id="email" name="email" type="email" required autocomplete="email">
+                <span class="field-error" id="err_email">Please enter a valid email address.</span>
+              </div>
+            </div>
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="residential_address">Residential Address</label>
+                <input id="residential_address" name="residential_address" type="text" autocomplete="street-address">
+              </div>
+              <div class="fp-field">
+                <label for="city">City</label>
+                <input id="city" name="city" type="text" value="Addis Ababa" autocomplete="address-level2">
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <span></span>
+              <button type="button" class="btn-next" data-next="1">Next: Emergency Contact →</button>
+            </div>
+          </div>
+
+          <!-- ── Step 2: Emergency Contact ── -->
+          <div class="form-step" data-step="1">
+            <div class="step-header">
+              <div class="step-tag">Section 2 of 7</div>
+              <h2>Emergency Contact</h2>
+              <p>Someone we can reach if we are unable to contact you.</p>
+            </div>
+
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="emergency_contact_name">Full Name <span class="req">*</span></label>
+                <input id="emergency_contact_name" name="emergency_contact_name" type="text" required>
+                <span class="field-error" id="err_emergency_contact_name">Please enter the emergency contact's name.</span>
+              </div>
+              <div class="fp-field">
+                <label for="emergency_contact_relationship">Relationship</label>
+                <input id="emergency_contact_relationship" name="emergency_contact_relationship" type="text" placeholder="e.g. Spouse, Parent, Sibling">
+              </div>
+            </div>
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="emergency_contact_phone">Phone Number <span class="req">*</span></label>
+                <input id="emergency_contact_phone" name="emergency_contact_phone" type="tel" required autocomplete="tel">
+                <span class="field-error" id="err_emergency_contact_phone">Please enter the emergency contact's phone number.</span>
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <button type="button" class="btn-back" data-prev="0">← Back</button>
+              <button type="button" class="btn-next" data-next="2">Next: Position &amp; Education →</button>
+            </div>
+          </div>
+
+          <!-- ── Step 3: Position & Education ── -->
+          <div class="form-step" data-step="2">
+            <div class="step-header">
+              <div class="step-tag">Section 3 of 7</div>
+              <h2>Position &amp; Education</h2>
+              <p>The role you're applying for and your educational background.</p>
+            </div>
+
+            <div class="fp-row single">
+              <div class="fp-field">
+                <label for="position_applied">Position Applying For <span class="req">*</span></label>
+                <select id="position_applied" name="position_applied" required>
+                  <option value="">— Select a position —</option>
+                  <option value="waiter_waitress">Waiter / Waitress</option>
+                  <option value="bartender">Bartender</option>
+                  <option value="chef">Chef</option>
+                  <option value="cook">Cook</option>
+                  <option value="kitchen_assistant">Kitchen Assistant</option>
+                  <option value="steward">Steward</option>
+                  <option value="cashier">Cashier</option>
+                  <option value="barista">Barista</option>
+                  <option value="cleaner">Cleaner</option>
+                  <option value="event_support_staff">Event Support Staff</option>
+                  <option value="supervisor">Supervisor</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="field-error" id="err_position_applied">Please select a position.</span>
+              </div>
+            </div>
+            <div class="fp-row single" id="apply_other_position_wrap" style="display:none;">
+              <div class="fp-field">
+                <label for="apply_other_position_note">Specify Position</label>
+                <input id="apply_other_position_note" name="other_position_note" type="text">
+              </div>
+            </div>
+
+            <div style="height:24px;"></div>
+
+            <div class="fp-row">
+              <div class="fp-field">
+                <label for="highest_education_level">Highest Education Level</label>
+                <select id="highest_education_level" name="highest_education_level">
+                  <option value="">— Select —</option>
+                  <option value="primary">Primary School</option>
+                  <option value="secondary">Secondary School (Grade 10/12)</option>
+                  <option value="diploma">Diploma / TVET</option>
+                  <option value="degree">Bachelor's Degree</option>
+                  <option value="masters">Master's Degree</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="fp-field">
+                <label for="school_or_college">School / College</label>
+                <input id="school_or_college" name="school_or_college" type="text">
+              </div>
+            </div>
+            <div class="fp-row single">
+              <div class="fp-field">
+                <label for="qualification">Qualification / Field of Study</label>
+                <input id="qualification" name="qualification" type="text" placeholder="e.g. Hotel Management, Food Science">
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <button type="button" class="btn-back" data-prev="1">← Back</button>
+              <button type="button" class="btn-next" data-next="3">Next: Work Experience →</button>
+            </div>
+          </div>
+
+          <!-- ── Step 4: Work Experience ── -->
+          <div class="form-step" data-step="3">
+            <div class="step-header">
+              <div class="step-tag">Section 4 of 7</div>
+              <h2>Work Experience</h2>
+              <p>Your hospitality work history, if any.</p>
+            </div>
+
+            <div class="fp-row single">
+              <div class="fp-field">
+                <label style="margin-bottom:10px;">Do you have prior hospitality experience?</label>
+                <div class="check-group inline">
+                  <label class="check-label">
+                    <input type="radio" name="has_hospitality_experience" value="true" id="exp_yes">
+                    Yes
+                  </label>
+                  <label class="check-label">
+                    <input type="radio" name="has_hospitality_experience" value="false" id="exp_no" checked>
+                    No
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div id="experience_fields" style="display:none;">
+              <div class="fp-row" style="margin-top:16px;">
+                <div class="fp-field">
+                  <label for="previous_company">Previous Company / Employer</label>
+                  <input id="previous_company" name="previous_company" type="text">
+                </div>
+                <div class="fp-field">
+                  <label for="previous_position">Previous Position / Role</label>
+                  <input id="previous_position" name="previous_position" type="text">
+                </div>
+              </div>
+              <div class="fp-row">
+                <div class="fp-field">
+                  <label for="years_of_experience">Years of Experience</label>
+                  <input id="years_of_experience" name="years_of_experience" type="number" min="0" step="0.5" placeholder="e.g. 2.5">
+                </div>
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <button type="button" class="btn-back" data-prev="2">← Back</button>
+              <button type="button" class="btn-next" data-next="4">Next: Availability &amp; Skills →</button>
+            </div>
+          </div>
+
+          <!-- ── Step 5: Availability & Skills ── -->
+          <div class="form-step" data-step="4">
+            <div class="step-header">
+              <div class="step-tag">Section 5 of 7</div>
+              <h2>Availability &amp; Skills</h2>
+              <p>Tell us when you're available and any relevant skills you have.</p>
+            </div>
+
+            <div class="fp-row single">
+              <div class="fp-field">
+                <label style="margin-bottom:10px;">Available Days <span class="req">*</span></label>
+                <div class="check-group inline" id="available_days_group">
+                  <label class="check-label"><input type="checkbox" name="available_days" value="monday"> Monday</label>
+                  <label class="check-label"><input type="checkbox" name="available_days" value="tuesday"> Tuesday</label>
+                  <label class="check-label"><input type="checkbox" name="available_days" value="wednesday"> Wednesday</label>
+                  <label class="check-label"><input type="checkbox" name="available_days" value="thursday"> Thursday</label>
+                  <label class="check-label"><input type="checkbox" name="available_days" value="friday"> Friday</label>
+                  <label class="check-label"><input type="checkbox" name="available_days" value="saturday"> Saturday</label>
+                  <label class="check-label"><input type="checkbox" name="available_days" value="sunday"> Sunday</label>
+                </div>
+                <span class="field-error" id="err_available_days">Please select at least one available day.</span>
+              </div>
+            </div>
+
+            <div class="fp-row single" style="margin-top:20px;">
+              <div class="fp-field">
+                <label for="preferred_shift">Preferred Shift</label>
+                <select id="preferred_shift" name="preferred_shift">
+                  <option value="">— No preference —</option>
+                  <option value="morning">Morning</option>
+                  <option value="afternoon">Afternoon</option>
+                  <option value="evening">Evening</option>
+                  <option value="night">Night</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="fp-row single" style="margin-top:20px;">
+              <div class="fp-field">
+                <label style="margin-bottom:10px;">Skills</label>
+                <div class="check-group inline" id="skills_group">
+                  <label class="check-label"><input type="checkbox" name="skills" value="food_service"> Food Service</label>
+                  <label class="check-label"><input type="checkbox" name="skills" value="beverage_service"> Beverage Service</label>
+                  <label class="check-label"><input type="checkbox" name="skills" value="barista"> Barista</label>
+                  <label class="check-label"><input type="checkbox" name="skills" value="wine_service"> Wine Service</label>
+                  <label class="check-label"><input type="checkbox" name="skills" value="cooking"> Cooking</label>
+                  <label class="check-label"><input type="checkbox" name="skills" value="pastry"> Pastry &amp; Baking</label>
+                  <label class="check-label"><input type="checkbox" name="skills" value="table_setting"> Table Setting</label>
+                  <label class="check-label"><input type="checkbox" name="skills" value="event_setup"> Event Setup</label>
+                  <label class="check-label"><input type="checkbox" name="skills" value="cash_handling"> Cash Handling</label>
+                  <label class="check-label"><input type="checkbox" name="skills" value="customer_service"> Customer Service</label>
+                  <label class="check-label"><input type="checkbox" name="skills" value="english_communication"> English Communication</label>
+                  <label class="check-label"><input type="checkbox" name="skills" value="team_leadership"> Team Leadership</label>
+                </div>
+              </div>
+            </div>
+            <div class="fp-row single" style="margin-top:12px;">
+              <div class="fp-field">
+                <label for="other_skill_note">Other Skills</label>
+                <input id="other_skill_note" name="other_skill_note" type="text" placeholder="Any additional skills…">
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <button type="button" class="btn-back" data-prev="3">← Back</button>
+              <button type="button" class="btn-next" data-next="5">Next: Medical &amp; Declaration →</button>
+            </div>
+          </div>
+
+          <!-- ── Step 6: Medical & Declaration ── -->
+          <div class="form-step" data-step="5">
+            <div class="step-header">
+              <div class="step-tag">Section 6 of 7</div>
+              <h2>Medical &amp; Declaration</h2>
+              <p>Confirm your fitness to work and declare that your application is truthful.</p>
+            </div>
+
+            <div class="fp-row single">
+              <div class="fp-field">
+                <label style="margin-bottom:10px;">Are you medically fit to work? <span class="req">*</span></label>
+                <div class="check-group inline">
+                  <label class="check-label">
+                    <input type="radio" name="medically_fit_to_work" value="true" id="fit_yes" checked>
+                    Yes, I am medically fit to work
+                  </label>
+                  <label class="check-label">
+                    <input type="radio" name="medically_fit_to_work" value="false" id="fit_no">
+                    No — I have a condition to disclose
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div class="fp-row single" id="medical_explanation_wrap" style="display:none;">
+              <div class="fp-field">
+                <label for="medical_explanation">Please explain your condition <span class="req">*</span></label>
+                <textarea id="medical_explanation" name="medical_explanation" rows="3"></textarea>
+                <span class="field-error" id="err_medical_explanation">An explanation is required when you are not medically fit.</span>
+              </div>
+            </div>
+
+            <div class="fp-row single" style="margin-top:28px;">
+              <div class="fp-field">
+                <label style="margin-bottom:14px;">Declaration <span class="req">*</span></label>
+                <div class="check-group">
+                  <label class="check-label">
+                    <input type="checkbox" name="certified_information_accurate" id="certified_information_accurate" required>
+                    I certify that all information provided in this application is true, accurate, and complete to the best of my knowledge.
+                  </label>
+                </div>
+                <span class="field-error" id="err_declaration">You must certify your application before submitting.</span>
+              </div>
+            </div>
+            <div class="fp-row" style="margin-top:16px;">
+              <div class="fp-field">
+                <label for="applicant_signature_name">Full Name (as signature)</label>
+                <input id="applicant_signature_name" name="applicant_signature_name" type="text" autocomplete="name">
+              </div>
+              <div class="fp-field">
+                <label for="declaration_date">Date</label>
+                <input id="declaration_date" name="declaration_date" type="date">
+              </div>
+            </div>
+
+            <div class="step-footer">
+              <button type="button" class="btn-back" data-prev="4">← Back</button>
+              <button type="button" class="btn-next" data-next="6">Next: Documents →</button>
+            </div>
+          </div>
+
+          <!-- ── Step 7: Document Uploads ── -->
+          <div class="form-step" data-step="6">
+            <div class="step-header">
+              <div class="step-tag">Section 7 of 7</div>
+              <h2>Document Uploads</h2>
+              <p>Upload supporting documents. Required items are marked — others help strengthen your application.</p>
+            </div>
+
+            <div class="doc-upload-grid">
+
+              <div class="doc-upload-item">
+                <div class="doc-upload-header">
+                  <span class="doc-name">Passport Photo</span>
+                  <span class="doc-badge required">Required</span>
+                </div>
+                <div class="doc-upload-body">
+                  <div class="upload-zone" id="zone_passport_photo">
+                    <input type="file" name="passport_photo" id="file_passport_photo" accept="image/*" aria-label="Upload passport photo">
+                    <span class="upload-icon">🖼️</span>
+                    <p>Drag &amp; drop or click to upload</p>
+                    <p class="upload-hint">JPG, PNG — max 5 MB</p>
+                  </div>
+                  <div class="doc-upload-status" id="status_passport_photo"></div>
+                </div>
+              </div>
+
+              <div class="doc-upload-item">
+                <div class="doc-upload-header">
+                  <span class="doc-name">CV / Résumé</span>
+                  <span class="doc-badge required">Required</span>
+                </div>
+                <div class="doc-upload-body">
+                  <div class="upload-zone" id="zone_cv_resume">
+                    <input type="file" name="cv_resume" id="file_cv_resume" accept=".pdf,.doc,.docx" aria-label="Upload CV or résumé">
+                    <span class="upload-icon">📄</span>
+                    <p>Drag &amp; drop or click to upload</p>
+                    <p class="upload-hint">PDF, DOC, DOCX — max 10 MB</p>
+                  </div>
+                  <div class="doc-upload-status" id="status_cv_resume"></div>
+                </div>
+              </div>
+
+              <div class="doc-upload-item">
+                <div class="doc-upload-header">
+                  <span class="doc-name">National ID / Passport</span>
+                  <span class="doc-badge">Optional</span>
+                </div>
+                <div class="doc-upload-body">
+                  <div class="upload-zone" id="zone_national_id_passport">
+                    <input type="file" name="national_id_passport" id="file_national_id_passport" accept="image/*,.pdf" aria-label="Upload national ID or passport">
+                    <span class="upload-icon">🪪</span>
+                    <p>Drag &amp; drop or click to upload</p>
+                    <p class="upload-hint">JPG, PNG, PDF — max 10 MB</p>
+                  </div>
+                  <div class="doc-upload-status" id="status_national_id_passport"></div>
+                </div>
+              </div>
+
+              <div class="doc-upload-item">
+                <div class="doc-upload-header">
+                  <span class="doc-name">Educational Certificate</span>
+                  <span class="doc-badge">Optional</span>
+                </div>
+                <div class="doc-upload-body">
+                  <div class="upload-zone" id="zone_educational_certificate">
+                    <input type="file" name="educational_certificate" id="file_educational_certificate" accept="image/*,.pdf" aria-label="Upload educational certificate">
+                    <span class="upload-icon">🎓</span>
+                    <p>Drag &amp; drop or click to upload</p>
+                    <p class="upload-hint">JPG, PNG, PDF — max 10 MB</p>
+                  </div>
+                  <div class="doc-upload-status" id="status_educational_certificate"></div>
+                </div>
+              </div>
+
+              <div class="doc-upload-item">
+                <div class="doc-upload-header">
+                  <span class="doc-name">Experience Certificate</span>
+                  <span class="doc-badge">Optional</span>
+                </div>
+                <div class="doc-upload-body">
+                  <div class="upload-zone" id="zone_experience_certificate">
+                    <input type="file" name="experience_certificate" id="file_experience_certificate" accept="image/*,.pdf" aria-label="Upload experience certificate">
+                    <span class="upload-icon">📋</span>
+                    <p>Drag &amp; drop or click to upload</p>
+                    <p class="upload-hint">JPG, PNG, PDF — max 10 MB</p>
+                  </div>
+                  <div class="doc-upload-status" id="status_experience_certificate"></div>
+                </div>
+              </div>
+
+            </div><!-- /.doc-upload-grid -->
+
+            <div class="step-footer">
+              <button type="button" class="btn-back" data-prev="5">← Back</button>
+              <button type="submit" class="btn-next" id="applySubmitBtn">Submit Application →</button>
+            </div>
+            <p class="form-status-bar" id="applyStatus" role="status" aria-live="polite"></p>
+          </div>
+
+        </form>
+      </div><!-- /.form-card -->
+    </div><!-- /.form-shell -->
+  </div><!-- /.wrap -->
+</div><!-- /.form-page -->
+
+<footer>
+  <div class="wrap foot-row">
+    <a href="index.html" class="brand">
+      <img src="assets/yalon_logo.png" alt="Yalon Logo">
+    </a>
+    <span class="fine">© <span id="year"></span> Yalon Professional Staffing Solutions — Addis Ababa, Ethiopia</span>
+  </div>
+</footer>
+
+<script type="module" src="js/nav.js"></script>
+<script type="module" src="js/apply-form.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

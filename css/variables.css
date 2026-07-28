@@ -20,4 +20,10 @@
   --font-display:'Anton', sans-serif;
   --font-body:'Cormorant Garamond', serif;
   --font-mono:'IBM Plex Mono', monospace;
+
+  /* washi tape tokens */
+  --tape-a: #C9A44E;   /* brass-warm — main stripe */
+  --tape-b: #D4B06A;   /* lighter brass — alternate stripe */
+  --tape-dark-a: #8B6F32; /* darkened variants for dark-mode contexts */
+  --tape-dark-b: #A07D3A;
 }
